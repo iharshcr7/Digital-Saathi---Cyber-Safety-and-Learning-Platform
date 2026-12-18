@@ -1,0 +1,171 @@
+.lang-selector {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.lang-selector-icon {
+  position: absolute;
+  inset-inline-start: 12px;
+  pointer-events: none;
+  color: var(--ds-teal);
+}
+
+.lang-select {
+  min-height: 48px;
+  padding-inline: 36px 8px;
+  border: 1.5px solid #768379;
+  border-radius: var(--radius-pill);
+  background-color: #f8fafc;
+  color: var(--ds-navy);
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lang-select:focus-visible {
+  outline: 3px solid #164fa2;
+  outline-offset: 2px;
+}
+
+.a11y-toolbar {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.a11y-btn {
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 13px;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid var(--ds-border);
+  background: #ffffff;
+  color: var(--ds-navy);
+  font-weight: 700;
+  font-size: 1rem;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  white-space: nowrap;
+}
+
+.a11y-btn:hover {
+  background: #f1f5f9;
+  border-color: var(--ds-teal);
+}
+
+.a11y-btn.active {
+  background: var(--ds-navy);
+  color: #ffffff;
+  border-color: var(--ds-navy);
+}
+
+.tts-btn, .tts-stop-btn { min-height: 48px; border-radius: 6px; }
+
+.tts-controls {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.tts-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 15px;
+  border: 2px solid var(--ds-teal);
+  background: var(--ds-teal-soft);
+  color: #0f5132;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.tts-btn:hover:not(:disabled) {
+  background: #99f6e4;
+}
+
+.tts-stop-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 15px;
+  border: 2px solid var(--danger-border);
+  background: var(--danger-bg);
+  color: var(--danger-text);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.tts-notice {
+  font-size: 0.85rem;
+  color: var(--ds-text-muted);
+  margin: 6px 0 0;
+}
+
+/* High Contrast Mode */
+html.high-contrast body {
+  background: #ffffff;
+  color: #000000;
+}
+
+html.high-contrast .kids-hero,
+html.high-contrast .help-banner {
+  background: #0f172a !important;
+  color: #ffffff !important;
+}
+
+html.high-contrast .kids-progress-panel,
+html.high-contrast .lesson-detail-card,
+html.high-contrast .game-arena,
+html.high-contrast .scam-sim-box,
+html.high-contrast .quiz-card-box,
+html.high-contrast .ds-card,
+html.high-contrast .article-card,
+html.high-contrast .sim-shell,
+html.high-contrast .ai-chat-card,
+html.high-contrast .gov-service-card {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border: 2.5px solid #0f172a !important;
+  box-shadow: none !important;
+}
+
+html.high-contrast .btn-primary,
+html.high-contrast .game-tab-btn.active,
+html.high-contrast .kids-subnav-btn.active,
+html.high-contrast .lesson-list-btn.active,
+html.high-contrast .quiz-topic-btn.active {
+  background: #000000 !important;
+  color: #fde047 !important;
+  border-color: #000000 !important;
+}
+
+html.high-contrast :focus-visible {
+  outline: 4px solid #dc2626 !important;
+  outline-offset: 3px !important;
+}
+
+/* Simplified View Mode */
+html.simplified-nav .kids-highlights,
+html.simplified-nav .ds-nonessential-decor,
+html.simple-view .ds-nonessential-decor {
+  display: none !important;
+}
+
+html.simple-view body {
+  line-height: 1.85;
+}
+
+html.simplified-nav .kids-subnav {
+  gap: 10px;
+}
+
+html.simplified-nav .kids-subnav-btn {
+  padding: 12px 18px;
+  font-size: 1rem;
+}
+
+.guide-bar .a11y-btn { border-radius: 8px; border-color: var(--forest); }
